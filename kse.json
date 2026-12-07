@@ -8,7 +8,7 @@
   "status": "stale",
   "stocksStatus": "stale",
   "stocksError": "Could not reach the All-Share stock table.",
-  "stocksLastAttemptAt": "2026-12-06T19:07:08.020Z",
+  "stocksLastAttemptAt": "2026-12-07T01:10:36.235Z",
   "stocks": {
     "NBK": {
       "price": 870,
@@ -649,5 +649,5 @@
   "stocksCount": 127,
   "stocksUpdatedAt": "2026-11-10T15:41:12.332Z",
   "lastError": "Could not locate the All Share Index value on any target page.",
-  "lastAttemptAt": "2026-12-06T19:07:08.020Z"
+  "lastAttemptAt": "2026-12-07T01:10:36.235Z"
 }
