@@ -1,6 +1,6 @@
 Access Denied
 You don't have permission to access "http://www.boursakuwait.com.kw/en/securities/prices-and-screens/market-watch/" on this server.
 
-Reference #18.85cadc17.1797663445.146abb06
+Reference #18.85cadc17.1797685280.151f227d
 
-https://errors.edgesuite.net/18.85cadc17.1797663445.146abb06
+https://errors.edgesuite.net/18.85cadc17.1797685280.151f227d
